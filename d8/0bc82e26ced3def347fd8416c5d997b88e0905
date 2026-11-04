@@ -1,0 +1,47 @@
+internal/server/endpoints.go
+  s_00f683a719fa68::t_ba426c73de750e 497-502
+  s_00f683a719fa68::t_74b13ab2a03fc5 496,503
+internal/plan/files.go
+  s_00f683a719fa68::t_74b13ab2a03fc5 1-3,10-13,43-46,70
+  s_00f683a719fa68::t_ba426c73de750e 4-9,14-42,47-69
+internal/proto/proto.go
+  s_00f683a719fa68::t_74b13ab2a03fc5 381-382,386-387
+  s_00f683a719fa68::t_ba426c73de750e 383-385,388-390
+internal/workspace/workspace.go
+  s_00f683a719fa68::t_74b13ab2a03fc5 230-231
+internal/workspace/client_workspace.go
+  s_00f683a719fa68::t_ba426c73de750e 1510,1515
+  s_00f683a719fa68::t_74b13ab2a03fc5 1507-1509,1511-1514,1516
+internal/backend/config.go
+  s_00f683a719fa68::t_ba426c73de750e 14,364-368,373-377
+  s_00f683a719fa68::t_74b13ab2a03fc5 361-363,369-372,378
+internal/server/config.go
+  s_00f683a719fa68::t_74b13ab2a03fc5 527-529,536-539,551
+  s_00f683a719fa68::t_ba426c73de750e 530-535,540-550
+internal/workspace/app_workspace.go
+  s_00f683a719fa68::t_74b13ab2a03fc5 578-580,582-585,587
+  s_00f683a719fa68::t_ba426c73de750e 22,581,586
+internal/client/config.go
+  s_00f683a719fa68::t_ba426c73de750e 451-463,468-480
+  s_00f683a719fa68::t_74b13ab2a03fc5 448-450,464-467,481
+internal/plan/files_test.go
+  s_00f683a719fa68::t_ce7854237d749e 1-42
+internal/workspace/client_workspace_test.go
+  s_00f683a719fa68::t_6191531bb2a9c5 1083-1114
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d80bc82e26ced3def347fd8416c5d997b88e0905",
+  "prompts": {},
+  "sessions": {
+    "s_00f683a719fa68": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a6c5-49b4-7413-8631-02a56f246c25",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Vadim Inshakov <vadiminshakov@gmail.com>"
+    }
+  }
+}
