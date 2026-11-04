@@ -25,6 +25,7 @@ internal/ui/model/ui_test.go
   s_45f482f6b529d2::t_c6524a8e51b316 515,518
   s_07283b24e216a4::t_46b0f5ae43a8ff 1041,1062-1072
   s_07283b24e216a4::t_2e95fa08620abb 25,509
+  s_6e76609737cc70::t_9e21939800621b 1061
 internal/workspace/client_workspace_test.go
   s_07283b24e216a4::t_46b0f5ae43a8ff 16,1173,1248-1254
   s_07283b24e216a4::t_9eed2528d0794e 1255
@@ -94,6 +95,14 @@ internal/ui/chat/assistant_plan_test.go
         "tool": "cline",
         "id": "conv_1789820234800_q6t4ikw",
         "model": "unknown"
+      },
+      "human_author": "Vadim Inshakov <vadiminshakov@gmail.com>"
+    },
+    "s_6e76609737cc70": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a85c-febc-7ac2-a676-f1b1145b7bbe",
+        "model": "gpt-6.1-sol"
       },
       "human_author": "Vadim Inshakov <vadiminshakov@gmail.com>"
     },
