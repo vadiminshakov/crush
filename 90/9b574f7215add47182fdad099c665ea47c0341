@@ -1,0 +1,124 @@
+internal/ui/styles/styles.go
+  s_98d0c9cee3734e::t_3554c5f818ec95 372-374
+internal/proto/proto.go
+  s_07283b24e216a4::t_103e7bc28027dd 121-123
+  s_98d0c9cee3734e::t_72491812d731a6 129
+internal/agent/notify/notify.go
+  s_98d0c9cee3734e::t_6b8c2bc2c50c2d 84
+  s_07283b24e216a4::t_103e7bc28027dd 75-78
+internal/agent/plan_persistence_test.go
+  s_07283b24e216a4::t_2d627ac91d952f 27,35,41,59,70,90,96
+  s_98d0c9cee3734e::t_42f4929886238e 170,174,178-180,182-183
+  s_07283b24e216a4::t_1919cca191b7a5 9
+internal/ui/model/chat.go
+  s_07283b24e216a4::t_1919cca191b7a5 4,17,22,1040,1043,1048,1053-1061,1085,1088-1098
+internal/server/events.go
+  s_98d0c9cee3734e::t_5daeb7f78e9027 207
+internal/workspace/client_workspace.go
+  s_98d0c9cee3734e::t_c3c2d2db9de2a5 1624
+internal/ui/model/plan_link_test.go
+  s_07283b24e216a4::t_9863e0e94154f4 1-22,24-91
+  s_07283b24e216a4::t_fe2192e4e24f91 23
+internal/ui/model/ui_test.go
+  s_98d0c9cee3734e::t_0edf58402c36f2 612-630,642-661
+  s_45f482f6b529d2::t_3489ed690533ed 631,633-637,639-640
+  s_45f482f6b529d2::t_c6524a8e51b316 638,641
+  s_07283b24e216a4::t_46b0f5ae43a8ff 1259,1473-1483
+  s_07283b24e216a4::t_2e95fa08620abb 32,632
+  s_6e76609737cc70::t_9e21939800621b 1279
+internal/workspace/client_workspace_test.go
+  s_07283b24e216a4::t_46b0f5ae43a8ff 21,1602,1732-1738
+  s_07283b24e216a4::t_9eed2528d0794e 1739
+  s_ebfe76c448c50f::t_d1a28f591d79ba 1731
+internal/ui/styles/quickstyle.go
+  s_98d0c9cee3734e::t_4c40b1e8bcf8ad 1142-1144
+internal/ui/chat/assistant.go
+  s_15ed419ae87e71::t_4335bdded4d670 751,753
+  s_98d0c9cee3734e::t_de1b6a28b6fefb 218-223
+  s_45f482f6b529d2::t_f4ff0430a15262 639-648,651-652
+  s_07283b24e216a4::t_46b0f5ae43a8ff 8,229-232,468,482-490,654,661-664
+  s_15ed419ae87e71::t_c8f115627ce87d 17
+  s_07283b24e216a4::t_1919cca191b7a5 658-660,665-674,796-799,812
+  s_98d0c9cee3734e::t_6b67d304896c0e 781-787,791-795
+  s_45f482f6b529d2::t_0b8defa060c6e0 800,802-811,813-816
+  s_98d0c9cee3734e::t_f3fc4001d0765a 635-638,649-650,655-657
+  s_45f482f6b529d2::t_565a68b81c85a1 9-10
+  s_07283b24e216a4::t_8bf4c2c1272b0e 233,467,801
+  s_45f482f6b529d2::t_0e61cd05eb9f1d 224-228
+  s_07283b24e216a4::t_509a88850dc5c1 788-790
+internal/agent/plan_persistence.go
+  s_07283b24e216a4::t_2d627ac91d952f 44,67,86
+  s_98d0c9cee3734e::t_ba6f4442bf7371 28,33,37-40,42,54,56,64
+internal/ui/model/ui.go
+  s_98d0c9cee3734e::t_c5f829e8f55372 1105-1107
+  s_98d0c9cee3734e::t_2e546e14cc66de 6470,6472-6482,6488-6490
+  s_15ed419ae87e71::t_dd40c3c3f0584a 50
+  s_07283b24e216a4::t_1919cca191b7a5 1490-1492
+  s_15ed419ae87e71::t_0bfcb535dabd78 6503
+  s_07283b24e216a4::t_782b36b1ce55fa 6471,6483-6487
+internal/server/events_test.go
+  s_07283b24e216a4::t_46b0f5ae43a8ff 134,153
+internal/ui/chat/assistant_plan_test.go
+  s_45f482f6b529d2::t_c9628941e50875 221,226-247,249-251,253-254,256-257
+  s_98d0c9cee3734e::t_5db2b04b4cd1fe 200-219,223-225,258-259,553
+  s_45f482f6b529d2::t_9cf6a70cb2c0e4 222
+  s_45f482f6b529d2::t_ff8072b9975e6a 252,255
+  s_07283b24e216a4::t_9863e0e94154f4 6,356,516-532,537-552
+  s_07283b24e216a4::t_71ce0ea7919396 14,220,248,533-536
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "909b574f7215add47182fdad099c665ea47c0341",
+  "prompts": {},
+  "sessions": {
+    "s_07283b24e216a4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0b9d7-8bff-78d3-89b9-7a2a4d253508",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Vadim Inshakov <vadiminshakov@gmail.com>"
+    },
+    "s_15ed419ae87e71": {
+      "agent_id": {
+        "tool": "cline",
+        "id": "conv_1789817487044_mqz3s6c",
+        "model": "unknown"
+      },
+      "human_author": "Vadim Inshakov <vadiminshakov@gmail.com>"
+    },
+    "s_45f482f6b529d2": {
+      "agent_id": {
+        "tool": "cline",
+        "id": "conv_1789820234800_q6t4ikw",
+        "model": "unknown"
+      },
+      "human_author": "Vadim Inshakov <vadiminshakov@gmail.com>"
+    },
+    "s_6e76609737cc70": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a85c-febc-7ac2-a676-f1b1145b7bbe",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Vadim Inshakov <vadiminshakov@gmail.com>"
+    },
+    "s_98d0c9cee3734e": {
+      "agent_id": {
+        "tool": "cline",
+        "id": "conv_1789816286997_zrl8dy9",
+        "model": "unknown"
+      },
+      "human_author": "Vadim Inshakov <vadiminshakov@gmail.com>"
+    },
+    "s_ebfe76c448c50f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a12a6d-557f-7f81-944a-5c0b9f40f9fc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Vadim Inshakov <vadiminshakov@gmail.com>"
+    }
+  }
+}

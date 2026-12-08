@@ -1,0 +1,23 @@
+internal/ui/chat/assistant.go
+  s_00f683a719fa68::t_799dda32677663 711
+internal/agent/plan_persistence.go
+  s_00f683a719fa68::t_153561e3b135f2 28,33,37-39,41,53
+internal/ui/chat/assistant_plan_test.go
+  s_00f683a719fa68::t_6b464ad2dfa3c2 456,459-464,466-472
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0fe8630f669622cc959d939eb348303ca8f5bbdc",
+  "prompts": {},
+  "sessions": {
+    "s_00f683a719fa68": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a6c5-49b4-7413-8631-02a56f246c25",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Vadim Inshakov <vadiminshakov@gmail.com>"
+    }
+  }
+}

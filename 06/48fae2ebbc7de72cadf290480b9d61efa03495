@@ -1,0 +1,23 @@
+internal/ui/model/ui_test.go
+  s_6e76609737cc70::t_903d0ab1e8ca9e 32
+internal/ui/model/plans.go
+  s_6e76609737cc70::t_903d0ab1e8ca9e 54-55,57-58,60-61,63-64,66-67,69-70,75-76,82-83,86-87
+internal/ui/dialog/plans_test.go
+  s_6e76609737cc70::t_903d0ab1e8ca9e 60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0648fae2ebbc7de72cadf290480b9d61efa03495",
+  "prompts": {},
+  "sessions": {
+    "s_6e76609737cc70": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a85c-febc-7ac2-a676-f1b1145b7bbe",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Vadim Inshakov <vadiminshakov@gmail.com>"
+    }
+  }
+}
