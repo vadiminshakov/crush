@@ -1,0 +1,19 @@
+internal/ui/dialog/commands.go
+  s_6875f4b64cfc45::t_0ab0a667ed3719 239,242
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1068ff843a1091ab73fd542807bbbca69f27ee5a",
+  "prompts": {},
+  "sessions": {
+    "s_6875f4b64cfc45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25647-e5d3-7222-9ed7-6dc0db399d4a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Vadim Inshakov <vadiminshakov@gmail.com>"
+    }
+  }
+}
