@@ -17,6 +17,7 @@ internal/ui/dialog/commands.go
   s_00f683a719fa68::t_ab130cd050ed51 477
   s_00f683a719fa68::t_ba426c73de750e 4,253,255
   s_00f683a719fa68::t_6ff793b3130b8b 478
+  s_6875f4b64cfc45::t_70c8500409c017 171-173
 internal/ui/model/plans_test.go
   s_00f683a719fa68::t_ac2470913b6ed6 36-72
   s_00f683a719fa68::t_53a0c82efb5f3a 1-35,73-88
@@ -32,6 +33,14 @@ internal/ui/model/plans_test.go
         "tool": "codex",
         "id": "01a1a6c5-49b4-7413-8631-02a56f246c25",
         "model": "gpt-6.1-sol"
+      },
+      "human_author": "Vadim Inshakov <vadiminshakov@gmail.com>"
+    },
+    "s_6875f4b64cfc45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25647-e5d3-7222-9ed7-6dc0db399d4a",
+        "model": "gpt-6.2-sol"
       },
       "human_author": "Vadim Inshakov <vadiminshakov@gmail.com>"
     }
