@@ -1,0 +1,56 @@
+internal/ui/model/plans_test.go
+  s_6875f4b64cfc45::t_4e3fa660194154 81
+internal/ui/model/ui.go
+  s_6875f4b64cfc45::t_764a136e9fd3bc 1563
+  s_6875f4b64cfc45::t_4e3fa660194154 4075-4076
+internal/ui/dialog/plans.go
+  s_00f683a719fa68::t_cfaec042289f65 175-184,186-188
+internal/ui/dialog/plans_test.go
+  s_6875f4b64cfc45::t_a2bf7121edf8c4 28
+  s_6e76609737cc70::t_903d0ab1e8ca9e 57
+  s_6875f4b64cfc45::t_c9e1ee04a64de1 24
+internal/plan/markers_test.go
+  s_6875f4b64cfc45::t_c1f1a00adeeb39 1-67
+internal/proto/agent.go
+  s_6875f4b64cfc45::t_b7651550f5e7ea 32
+  s_6875f4b64cfc45::t_519c61f5d21555 33-34
+internal/workspace/client_workspace_test.go
+  s_6875f4b64cfc45::t_8d6ffc916a1ab2 21
+internal/ui/model/plans.go
+  s_6875f4b64cfc45::t_4e3fa660194154 97
+  s_6e76609737cc70::t_903d0ab1e8ca9e 54-55,57-58,60-61,63-64,66-67,69-70,75-76,82-83,86-87
+internal/ui/model/ui_test.go
+  s_6e76609737cc70::t_903d0ab1e8ca9e 32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4bb0726723c7b0cb09668c5584b4376afc95810f",
+  "prompts": {},
+  "sessions": {
+    "s_00f683a719fa68": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a6c5-49b4-7413-8631-02a56f246c25",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Vadim Inshakov <vadiminshakov@gmail.com>"
+    },
+    "s_6875f4b64cfc45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25647-e5d3-7222-9ed7-6dc0db399d4a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
+    "s_6e76609737cc70": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a85c-febc-7ac2-a676-f1b1145b7bbe",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Vadim Inshakov <vadiminshakov@gmail.com>"
+    }
+  }
+}
