@@ -1,0 +1,35 @@
+internal/ui/dialog/commands.go
+  s_97a9e93b63bc21::t_62fa99b9c9a499 15,74,96,105,612-613,615-619
+internal/ui/model/sidebar.go
+  s_97a9e93b63bc21::t_62fa99b9c9a499 80
+internal/ui/model/ui.go
+  s_97a9e93b63bc21::t_62fa99b9c9a499 46,204-208,677-678,1261-1273,1319-1321,1419-1437,1448,1452,1506,1657-1661,3382-3477,4173-4175,4500,6713-6721,6732-6769,6775,6777,6779-6781,6966-6967
+internal/ui/model/header.go
+  s_97a9e93b63bc21::t_62fa99b9c9a499 10,88,124,163,229-232
+internal/ui/model/pills.go
+  s_97a9e93b63bc21::t_62fa99b9c9a499 6,10,32-33,37-41,57-93,262,268-270,288,293,297-308,311-320,323-326,410-411,419-420,482,484,491,513-515,526-528
+internal/ui/styles/quickstyle.go
+  s_97a9e93b63bc21::t_62fa99b9c9a499 1068,1359
+internal/ui/styles/styles.go
+  s_97a9e93b63bc21::t_62fa99b9c9a499 291-293,733
+internal/ui/dialog/goal_input.go
+  s_97a9e93b63bc21::t_62fa99b9c9a499 1-189
+internal/ui/dialog/actions.go
+  s_97a9e93b63bc21::t_62fa99b9c9a499 269-278
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7cb9af376e36690d2c6b137b96ab7ace66a2d6d5",
+  "prompts": {},
+  "sessions": {
+    "s_97a9e93b63bc21": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ada4-9b6c-7c62-8db6-d96bc4bc6a54",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Vadim Inshakov <vadiminshakov@gmail.com>"
+    }
+  }
+}
