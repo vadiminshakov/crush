@@ -1,0 +1,22 @@
+internal/goal/runtime_test.go
+  s_10cf8090d0839c::t_af58e4b515ce18 12,186-208
+  s_10cf8090d0839c::t_ca479ceb038cb2 209-210
+internal/goal/runtime.go
+  s_10cf8090d0839c::t_849600d052fb08 78-79,135-140,159-170
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4241bb70c0480072636cfae1a2570061910d6453",
+  "prompts": {},
+  "sessions": {
+    "s_10cf8090d0839c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2adad-8ea1-7610-b181-6dc4691e1f09",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Vadim Inshakov <vadiminshakov@gmail.com>"
+    }
+  }
+}
