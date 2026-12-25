@@ -1,0 +1,36 @@
+internal/agent/notify/notify.go
+  s_97a9e93b63bc21::t_a628b9d326192d 38-40
+internal/workspace/app_workspace.go
+  s_97a9e93b63bc21::t_a628b9d326192d 23,327-376
+internal/config/load_test.go
+  s_97a9e93b63bc21::t_916a082b469e43 1052,1103
+internal/agent/agent.go
+  s_97a9e93b63bc21::t_a628b9d326192d 43,1130-1133
+internal/config/config.go
+  s_97a9e93b63bc21::t_a628b9d326192d 1490
+internal/agent/coordinator.go
+  s_97a9e93b63bc21::t_a628b9d326192d 36,649-656,2059-2060
+  s_97a9e93b63bc21::t_916a082b469e43 171,208-209,315,356,391,1370
+internal/app/app.go
+  s_97a9e93b63bc21::t_a628b9d326192d 87
+internal/workspace/client_workspace.go
+  s_97a9e93b63bc21::t_a628b9d326192d 27,632-659
+internal/workspace/workspace.go
+  s_97a9e93b63bc21::t_a628b9d326192d 18,215-221
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "275500c1e921a18d135e2cc30e3b2263fa95e97c",
+  "prompts": {},
+  "sessions": {
+    "s_97a9e93b63bc21": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ada4-9b6c-7c62-8db6-d96bc4bc6a54",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Vadim Inshakov <vadiminshakov@gmail.com>"
+    }
+  }
+}
