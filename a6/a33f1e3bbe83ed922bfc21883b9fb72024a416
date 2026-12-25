@@ -1,0 +1,49 @@
+internal/agent/agent.go
+  s_97a9e93b63bc21::t_b61485d4c21daf 895-900
+internal/agent/coordinator.go
+  s_97a9e93b63bc21::t_75bf6bb51b3ea1 391-393
+internal/agent/dispatch_cancel_test.go
+  s_97a9e93b63bc21::t_72a28342d75905 317,342
+internal/agent/goal_lifecycle_test.go
+  s_97a9e93b63bc21::t_be238c06c6c915 8,28
+internal/app/coder_agent_init_test.go
+  s_97a9e93b63bc21::t_b48222949fce83 7-8,99-100
+internal/backend/agent_runcomplete_test.go
+  s_97a9e93b63bc21::t_1f5e0f0e382e88 9-10,242-243
+internal/backend/agent_test.go
+  s_97a9e93b63bc21::t_fee0803997ffa3 10-11,274-275
+internal/backend/channels_test.go
+  s_97a9e93b63bc21::t_c307b0eff959c5 12-13,333-334
+internal/config/load_test.go
+  s_97a9e93b63bc21::t_61a41de720c5da 1074
+internal/server/e2e_agent_test.go
+  s_97a9e93b63bc21::t_78b9346a0bc185 15-16,789-790
+internal/ui/model/keyhint_test.go
+  s_97a9e93b63bc21::t_e18f50f21146d8 80
+internal/ui/model/lsp_test.go
+  s_97a9e93b63bc21::t_84f54d2aa6a754 24
+internal/ui/model/mode_menu_test.go
+  s_97a9e93b63bc21::t_b07dc62ecc91c4 206-208,210-216
+internal/ui/model/pills.go
+  s_97a9e93b63bc21::t_88c36dfe3fc49b 80,312,336-338
+internal/ui/model/session_busy_test.go
+  s_97a9e93b63bc21::t_d6290ece2d48c4 18,238,998-999
+internal/ui/model/ui_test.go
+  s_97a9e93b63bc21::t_dd52284f790d2e 402-405,499,1166,1206-1210
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a6a33f1e3bbe83ed922bfc21883b9fb72024a416",
+  "prompts": {},
+  "sessions": {
+    "s_97a9e93b63bc21": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ada4-9b6c-7c62-8db6-d96bc4bc6a54",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Vadim Inshakov <vadiminshakov@gmail.com>"
+    }
+  }
+}
