@@ -12,23 +12,39 @@ internal/ui/model/ui.go
   s_006c12417d8d19::t_af8453f8da4e00 4947-4948
   s_006c12417d8d19::t_6419c662556337 5883
   s_006c12417d8d19::t_2875c9264198c6 7972-7973
+  s_97a9e93b63bc21::t_cc3b15b4ebf34f 5979,6803-6804
+  s_97a9e93b63bc21::t_082b1f2422db8c 5917,5925-5927,5935,5963-5964,5977,5986,5988-5993,6009,6016,6028,6045,6053,6066,6103-6105
+  s_97a9e93b63bc21::t_ec0dcf8cb53924 1261,1263,2181,6985
 internal/ui/styles/quickstyle.go
   s_006c12417d8d19::t_01a14043159f0c 1304
   s_006c12417d8d19::t_4c1fc18b8ce287 951-953,1305-1306
   s_006c12417d8d19::t_022f6d3f5a31d9 950
 internal/ui/styles/styles.go
   s_006c12417d8d19::t_4c1fc18b8ce287 184-189
+  s_97a9e93b63bc21::t_082b1f2422db8c 702-704
 internal/ui/model/ui_test.go
   s_006c12417d8d19::t_be7135b1d2db31 1162
   s_006c12417d8d19::t_de579b72c9f1cb 23,384-389
+  s_97a9e93b63bc21::t_ec0dcf8cb53924 504
 internal/ui/util/util.go
   s_006c12417d8d19::t_4c1fc18b8ce287 40
 internal/ui/model/status.go
   s_006c12417d8d19::t_4c1fc18b8ce287 237
   s_006c12417d8d19::t_01a14043159f0c 142-144
+  s_97a9e93b63bc21::t_082b1f2422db8c 238
 internal/ui/model/goal.go
   s_006c12417d8d19::t_cc20e245ac28e4 1-61
   s_006c12417d8d19::t_70cff6dc5d5f96 62-143
+internal/ui/dialog/commands_test.go
+  s_97a9e93b63bc21::t_082b1f2422db8c 13,52
+internal/ui/dialog/picker_layout_test.go
+  s_97a9e93b63bc21::t_082b1f2422db8c 17
+internal/ui/model/keys.go
+  s_97a9e93b63bc21::t_cc3b15b4ebf34f 98-100,137-139
+internal/ui/dialog/dialog_test.go
+  s_97a9e93b63bc21::t_082b1f2422db8c 15,32
+internal/ui/dialog/commands.go
+  s_97a9e93b63bc21::t_ec0dcf8cb53924 94
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -41,6 +57,14 @@ internal/ui/model/goal.go
         "tool": "codex",
         "id": "01a0abcc-8428-7482-ae8f-466d2ed5767d",
         "model": "gpt-6-astra"
+      },
+      "human_author": "Vadim Inshakov <vadiminshakov@gmail.com>"
+    },
+    "s_97a9e93b63bc21": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ada4-9b6c-7c62-8db6-d96bc4bc6a54",
+        "model": "gpt-6.3-astra"
       },
       "human_author": "Vadim Inshakov <vadiminshakov@gmail.com>"
     }
