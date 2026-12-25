@@ -1,0 +1,21 @@
+internal/server/agent_cancel_test.go
+  s_97a9e93b63bc21::t_28a466421318f9 21
+internal/server/sessions_isbusy_test.go
+  s_97a9e93b63bc21::t_28a466421318f9 18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a9769be2893d97dee4677063b326bad3aac65d49",
+  "prompts": {},
+  "sessions": {
+    "s_97a9e93b63bc21": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ada4-9b6c-7c62-8db6-d96bc4bc6a54",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Vadim Inshakov <vadiminshakov@gmail.com>"
+    }
+  }
+}
