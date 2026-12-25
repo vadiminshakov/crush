@@ -1,0 +1,107 @@
+internal/db/goals.sql.go
+  s_ba63983f9e3606::t_378de66ef74da6 3,128-153
+  s_ba63983f9e3606::t_891dc8fe4ad834 154
+internal/db/db.go
+  s_ba63983f9e3606::t_378de66ef74da6 213-215,543-547,669,742
+internal/ui/model/ui.go
+  s_ba63983f9e3606::t_59ea801ad6c53b 1249,1259-1261,1269,1334-1349,1358,3405-3417,4138-4139,4604-4608,4967,5820-5822,5839-5841,5846,5924,5926-5929,5931-5932,5935,5939-5942,5982,5991,6718-6722,6736-6737,6745-6750,6832-6833,7939
+  s_ba63983f9e3606::t_134e657840ae83 678-680,1352,1355-1357,1372-1373,1453-1456,1678,1681,2183-2184,2190
+internal/db/querier.go
+  s_ba63983f9e3606::t_378de66ef74da6 91
+internal/app/app.go
+  s_ba63983f9e3606::t_7c1f81bb4508e8 183-186
+internal/ui/model/goal_test.go
+  s_ba63983f9e3606::t_843f9b25bcd3d8 10-74
+  s_ba63983f9e3606::t_8dcc2c6771abad 1-9,75-100
+internal/db/sql/goals.sql
+  s_ba63983f9e3606::t_378de66ef74da6 51-55
+internal/ui/dialog/goal.go
+  s_ba63983f9e3606::t_5ce41feb44b7d2 1-18,20-154,158,160-167,169-174,176,178-179,183-184,186,189,193-197,203-204,206,209,212
+  s_ba63983f9e3606::t_404f74036e799b 19,155-157,159,168,175,177,180-182,185,187-188,190-192,198-202,205,207-208,210-211
+internal/acp/tools.go
+  s_ba63983f9e3606::t_968977f40aad24 59,139-140
+internal/acp/tools_test.go
+  s_ba63983f9e3606::t_ef685cc5b2c0a7 75
+internal/agent/channelreply.go
+  s_ba63983f9e3606::t_78de625742eb13 17,240-241,322
+internal/agent/coordinator.go
+  s_ba63983f9e3606::t_45166813eadd57 458-489,612,2015-2016,2042,2046,2081-2085,2091,2095,2099-2101,2169,2173
+internal/agent/coordinator_test.go
+  s_ba63983f9e3606::t_ca74e8a505c367 19,889-909
+internal/agent/tools/bash.go
+  s_ba63983f9e3606::t_c0c0b202b1d563 308
+internal/agent/tools/terminal.go
+  s_ba63983f9e3606::t_f7a47fb64626ee 178-179,195,247
+internal/backend/session.go
+  s_ba63983f9e3606::t_9c5c94cb21f549 5,9,289-329
+internal/client/proto.go
+  s_ba63983f9e3606::t_3756a6c6ce6db1 20,316-317,1504-1519
+internal/goal/commands.go
+  s_ba63983f9e3606::t_3143e7746b9a46 97-115
+internal/goal/goal.go
+  s_ba63983f9e3606::t_08fa4bf7925b76 8,64,105-108,265-278
+internal/goal/goal_test.go
+  s_ba63983f9e3606::t_d4fd365e88441f 6,148-180
+internal/permission/permission.go
+  s_ba63983f9e3606::t_30d5f66ed7d6fd 209,310,539-543,545,560-567
+internal/permission/permission_test.go
+  s_ba63983f9e3606::t_a488d042ace101 1020-1037
+internal/proto/goal.go
+  s_ba63983f9e3606::t_e9cc622b26d3c4 1-14
+internal/pubsub/events.go
+  s_ba63983f9e3606::t_49320035e69e50 24
+internal/server/e2e_test.go
+  s_ba63983f9e3606::t_4c2e418da7d29a 20,231-234
+internal/server/endpoints.go
+  s_ba63983f9e3606::t_8b770bd2fb9789 281-290
+internal/server/events.go
+  s_ba63983f9e3606::t_ecf61e15b3cd81 15,188-189,293-294
+internal/server/goal_test.go
+  s_ba63983f9e3606::t_943873159aa7fa 1-100
+internal/server/proto.go
+  s_ba63983f9e3606::t_363c68f7805be4 1272-1290
+internal/ui/dialog/commands.go
+  s_ba63983f9e3606::t_961702fff54625 458
+internal/ui/dialog/goal_test.go
+  s_ba63983f9e3606::t_e91f79118520df 1-46
+internal/ui/model/goal.go
+  s_ba63983f9e3606::t_67409090787a87 11,16-19,28-32,53,55-57,59,65,73,78-80,82-86,89,95,108,130,138-149,159-234
+internal/ui/model/keyhint_test.go
+  s_ba63983f9e3606::t_a0f466106e497c 80
+internal/ui/model/lsp_test.go
+  s_ba63983f9e3606::t_a8775828b2bacc 24
+internal/ui/model/mode_menu.go
+  s_ba63983f9e3606::t_a2166edbb2433f 109-111,129-131
+internal/ui/model/pills.go
+  s_ba63983f9e3606::t_6d3f42495d2a7e 58-72,428,478,497,499-505,517-522
+internal/ui/model/ui_test.go
+  s_ba63983f9e3606::t_9f4189d6531082 499
+internal/workspace/app_workspace.go
+  s_ba63983f9e3606::t_88b1257998f28c 337-340
+internal/workspace/client_workspace.go
+  s_ba63983f9e3606::t_598305dc3fed8a 633,637-641,645,649,653-654,658,2021-2022
+internal/workspace/client_workspace_test.go
+  s_ba63983f9e3606::t_9988a1c3ffb304 31,2078-2114
+internal/workspace/workspace.go
+  s_ba63983f9e3606::t_f157c9e81f2ff7 217
+internal/ui/dialog/testdata/TestGoalDialogGolden.golden
+  s_ba63983f9e3606::t_18fcf3c1b5c197 1-27
+internal/ui/model/testdata/TestGoalPillGolden.golden
+  s_ba63983f9e3606::t_587a2b53b3f7a1 1-9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "228dc481e12b7d51caaf5c64ca6550845181612c",
+  "prompts": {},
+  "sessions": {
+    "s_ba63983f9e3606": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2aed3-e685-7dc1-bc44-50dce0f2445e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Vadim Inshakov <vadiminshakov@gmail.com>"
+    }
+  }
+}
