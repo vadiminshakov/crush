@@ -1,0 +1,23 @@
+internal/ui/model/sidebar.go
+  s_97a9e93b63bc21::t_175167bdff187a 87
+internal/agent/agent.go
+  s_97a9e93b63bc21::t_175167bdff187a 44
+internal/workspace/app_workspace.go
+  s_97a9e93b63bc21::t_175167bdff187a 23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5d9b08e45d5a43f9222e18ba4e318f19e2449a4f",
+  "prompts": {},
+  "sessions": {
+    "s_97a9e93b63bc21": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ada4-9b6c-7c62-8db6-d96bc4bc6a54",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Vadim Inshakov <vadiminshakov@gmail.com>"
+    }
+  }
+}
