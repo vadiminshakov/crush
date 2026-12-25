@@ -1,0 +1,20 @@
+internal/workspace/app_workspace.go
+  s_006c12417d8d19::t_32a7d14da892d0 348-349,351,355-356,358,371-374
+  s_006c12417d8d19::t_b8c40da25661ef 347,375
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3aae921fe444875d3b3b15b15513e2bd99891829",
+  "prompts": {},
+  "sessions": {
+    "s_006c12417d8d19": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0abcc-8428-7482-ae8f-466d2ed5767d",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Vadim Inshakov <vadiminshakov@gmail.com>"
+    }
+  }
+}
