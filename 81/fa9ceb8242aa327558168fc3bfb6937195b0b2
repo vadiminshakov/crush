@@ -1,0 +1,25 @@
+internal/ui/model/goal_test.go
+  s_43ecb7dbeb0720::t_3cd759990fc91b 80,95,101-173
+internal/ui/model/pills.go
+  s_43ecb7dbeb0720::t_22e849d27da158 57-69,77-82,260,266,291,336,411,438-439,441-453,479,488,500-501,538
+internal/ui/model/sidebar.go
+  s_43ecb7dbeb0720::t_f2828e8a8c9459 19,69-80,196-198
+internal/ui/model/ui.go
+  s_43ecb7dbeb0720::t_5dc7d8273938a2 1703,5169-5170,5172-5183,5208-5214
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "81fa9ceb8242aa327558168fc3bfb6937195b0b2",
+  "prompts": {},
+  "sessions": {
+    "s_43ecb7dbeb0720": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b1bf-0ca7-7fa1-ae5d-a02db99f6695",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Vadim Inshakov <vadiminshakov@gmail.com>"
+    }
+  }
+}
